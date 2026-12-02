@@ -22,23 +22,3 @@
 ```
 
     
-
----
-
-![](./2-most-commit-language.svg)
-
-```
-![](https://raw.githubusercontent.com/mtshiba/mtshiba/master/profile-summary-card-output/merko/2-most-commit-language.svg)
-```
-
-    
-
----
-
-![](./4-productive-time.svg)
-
-```
-![](https://raw.githubusercontent.com/mtshiba/mtshiba/master/profile-summary-card-output/merko/4-productive-time.svg)
-```
-
-    
